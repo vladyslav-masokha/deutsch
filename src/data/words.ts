@@ -31,7 +31,7 @@ const phrases: [string, string, string, string, Level][] = [
   ['sich entschuldigen', 'вибачитися', 'Ich möchte mich für die Verspätung entschuldigen.', 'Briefe', 'A2'],
   ['in Betracht ziehen', 'розглянути як варіант', 'Wir könnten auch den Bus in Betracht ziehen.', 'Sprechen', 'B1'],
   ['einen Antrag stellen', 'подати заяву', 'Ich möchte einen Antrag auf Wohngeld stellen.', 'Behörden', 'B1'],
-  ['Mit freundlichen Grüßen', 'З повагою', 'Mit freundlichen Grüßen, Vladyslav Masokha', 'Briefe', 'A2'],
+  ['Mit freundlichen Grüßen', 'З повагою', 'Mit freundlichen Grüßen, Stefan Müller', 'Briefe', 'A2'],
   ['Könnten Sie mir bitte …?', 'Чи могли б Ви мені …?', 'Könnten Sie mir bitte die Unterlagen schicken?', 'Briefe', 'A2'],
   ['Ich schlage vor, dass …', 'Я пропоную, щоб …', 'Ich schlage vor, dass wir uns um zehn treffen.', 'Sprechen', 'B1'],
   ['Meiner Meinung nach …', 'На мою думку …', 'Meiner Meinung nach ist die U-Bahn schneller.', 'Sprechen', 'B1'],
